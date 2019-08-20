@@ -8,37 +8,37 @@
     * Procedimiento de armado
     * Operación durante el programa
     * Procedimiento de desarme
-* Equipo
+* [[Equipo]]
     * Función
     * Personal necesario
     * Procedimiento de armado
     * Operación durante el programa
     * Procedimiento de desarme
-* Soporte técnico
+* [[Soporte técnico|soporte-tecnico]]
     * Función
     * Personal necesario
     * Procedimiento de armado
     * Operación durante el programa
     * Procedimiento de desarme
-* Estructuras
+* [[Estructuras]]
     * Función
     * Personal necesario
     * Procedimiento de armado
     * Operación durante el programa
     * Procedimiento de desarme
-* Audio
+* [[Audio]]
     * Función
     * Personal necesario
     * Procedimiento de armado
     * Operación durante el programa
     * Procedimiento de desarme
-* Video
+* [[Video]]
     * Función
     * Personal necesario
     * Procedimiento de armado
     * Operación durante el programa
     * Procedimiento de desarme
-* Plataforma
+* [[Plataforma]]
     * Función
     * Personal necesario
     * Procedimiento de armado
