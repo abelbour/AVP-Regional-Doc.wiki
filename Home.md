@@ -3,8 +3,8 @@
 ## Estructura del departamento
 ## Índice por división
 * Enlace AVP
-** Función
-** Personal necesario
-** Procedimiento de armado
-** Operación durante el programa
-** Procedimiento de desarme
+    * Función
+    * Personal necesario
+    * Procedimiento de armado
+    * Operación durante el programa
+    * Procedimiento de desarme
