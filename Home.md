@@ -1,4 +1,4 @@
-# Audio, Video y Plataforma - Circuito Entre Ríos 2  
+# Audio, Video y Plataforma - Circuito Entre Ríos 2   
 Documentación
 ## Estructura del departamento
 ## Índice por división
